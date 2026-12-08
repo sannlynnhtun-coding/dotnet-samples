@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="AsyncAwaitSample/AsyncAwaitSample.csproj" />
+  <Project Path="BulkInsertSample/BulkInsertSample/BulkInsertSample.csproj" />
+  <Project Path="DependencyInjectionSample/dependency-injection-sample.csproj" />
+  <Project Path="FileTypeDetector/FileTypeDetector/FileTypeDetector.csproj" />
+  <Project Path="SingleDbDotnetSample/src/SingleDbDotnetSample/SingleDbDotnetSample.csproj" />
+  <Project Path="SingleDbDotnetSample/tests/SingleDbDotnetSample.Tests/SingleDbDotnetSample.Tests.csproj" />
+  <Project Path="TransactionSample/TransactionSample/TransactionSample.csproj" />
+</Solution>

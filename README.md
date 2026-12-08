@@ -1,5 +1,20 @@
 # C# Examples
 
+## Build and test the included samples
+
+Use the .NET 10 SDK from the repository root.
+
+```sh
+dotnet build DotNetSamples.slnx -c Release
+dotnet test DotNetSamples.slnx -c Release --no-build
+```
+
+Each sample also has its own solution and run instructions.
+
+- [Single DB .NET Sample](./SingleDbDotnetSample/README.md) uses Dapper with Turso, SQLite, and DuckDB and includes notebook regression tests.
+- [Async Await Sample](./AsyncAwaitSample/README.md) demonstrates how the placement of `await` affects which operations overlap.
+- [Dependency Injection Sample](./DependencyInjectionSample/README.md) demonstrates constructor injection and swapping scoped services in an ASP.NET Core Web API.
+
 1. **Console Projects**:
    - Basic console applications demonstrating fundamental C# concepts.
 

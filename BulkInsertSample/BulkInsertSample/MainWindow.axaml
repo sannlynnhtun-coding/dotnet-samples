@@ -1,0 +1,18 @@
+<Window WindowStartupLocation="CenterScreen" xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="BulkInsertSample.MainWindow"
+        Title="Bulk Insert Sample (ADO.NET + Dapper)"
+        Width="700" Height="400">
+  <Grid Margin="20" RowDefinitions="Auto,Auto,Auto,*">
+    <TextBlock Text="SQL Server Connection String:" Margin="0,0,0,4"/>
+    <TextBox x:Name="ConnectionStringBox" Grid.Row="1" Watermark="Server=...;Database=...;Trusted_Connection=True;" Margin="0,0,0,12"/>
+
+    <StackPanel Grid.Row="2" Orientation="Horizontal" Spacing="8">
+      <NumericUpDown x:Name="RowCountBox" Minimum="1" Maximum="100000" Value="1000" Width="120" FormatString="0"/>
+      <Button Content="Bulk Insert (ADO.NET)" Click="AdoNetBulk_Click" VerticalAlignment="Bottom"/>
+      <Button Content="Bulk Insert (Dapper)" Click="DapperBulk_Click" VerticalAlignment="Bottom"/>
+    </StackPanel>
+
+    <TextBlock x:Name="StatusText" Grid.Row="3" Margin="0,16,0,0" TextWrapping="Wrap"/>
+  </Grid>
+</Window>

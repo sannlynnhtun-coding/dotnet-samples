@@ -1,0 +1,25 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="FileTypeDetector.MainWindow"
+        Title="File Type Detector"
+        Width="700" Height="450"
+        WindowStartupLocation="CenterScreen">
+  <Grid Margin="20" RowDefinitions="Auto,Auto,Auto,*">
+    <TextBlock Text="Select a file to check its type (PDF, JPG, PNG, XLS, XLSX):" Margin="0,0,0,12"/>
+
+    <StackPanel Grid.Row="1" Orientation="Horizontal" Spacing="8">
+      <Button Content="Browse File..." Click="Browse_Click" Width="140"/>
+      <TextBlock x:Name="FileNameText" VerticalAlignment="Center" Text="No file selected"/>
+    </StackPanel>
+
+    <StackPanel Grid.Row="2" Orientation="Horizontal" Spacing="8" Margin="0,16,0,0">
+      <Button Content="Check as PDF" Click="CheckPdf_Click"/>
+      <Button Content="Check as JPG" Click="CheckJpg_Click"/>
+      <Button Content="Check as PNG" Click="CheckPng_Click"/>
+      <Button Content="Check as XLS" Click="CheckXls_Click"/>
+      <Button Content="Check as XLSX" Click="CheckXlsx_Click"/>
+    </StackPanel>
+
+    <TextBlock x:Name="ResultText" Grid.Row="3" Margin="0,16,0,0" FontWeight="SemiBold" TextWrapping="Wrap"/>
+  </Grid>
+</Window>

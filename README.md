@@ -27,6 +27,9 @@
 
 8. **Software Design (Architecture)**:
    - Examples focused on software design principles and architecture.
+
+9. **[Avalonia UI Desktop Samples (.NET 10)](#avalonia-ui-desktop-samples-net-10)**
+   - C# examples for SQL Server transactions, bulk inserts, and file type detection.
   
 ## Give a Star! :star:
 
@@ -115,6 +118,12 @@ If you like this repository to learn or start your solution, please give it a st
 
 ## Windows Forms
 - [Lat Htauk Bay Din](https://github.com/sannlynnhtun-coding/LatHtaukBayDin.WinsForm)
+
+## Avalonia UI Desktop Samples (.NET 10)
+
+- [TransactionSample](./TransactionSample/) demonstrates SQL Server transactions with ADO.NET, Dapper, and Entity Framework Core (EF Core). It saves an order and its line items in a single transaction, committing both writes on success or rolling them back if either write fails.
+- [BulkInsertSample](./BulkInsertSample/) demonstrates SQL Server bulk inserts for large imports. It generates sample product rows, copies them from a `DataTable` to SQL Server in batches with ADO.NET `SqlBulkCopy`, and displays the elapsed time. Both the ADO.NET and Dapper-labeled paths use `SqlBulkCopy`.
+- [FileTypeDetector](./FileTypeDetector/) demonstrates file type detection from file contents. It reads a selected file into a byte array and checks file signatures (magic bytes) for PDF, JPEG (JPG), PNG, and the OLE and ZIP container formats used by Excel XLS and XLSX files.
 
 ## Packages
 

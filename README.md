@@ -9,11 +9,12 @@ dotnet build DotNetSamples.slnx -c Release
 dotnet test DotNetSamples.slnx -c Release --no-build
 ```
 
-Each sample also has its own solution and run instructions.
+Each sample has its own project and run instructions.
 
 - [Single DB .NET Sample](./SingleDbDotnetSample/README.md) uses Dapper with Turso, SQLite, and DuckDB and includes notebook regression tests.
 - [Async Await Sample](./AsyncAwaitSample/README.md) demonstrates how the placement of `await` affects which operations overlap.
 - [Dependency Injection Sample](./DependencyInjectionSample/README.md) demonstrates constructor injection and swapping scoped services in an ASP.NET Core Web API.
+- [Generic Command Dispatcher Pattern Sample](./GenericCommandDispatcherPatternSample/README.md) demonstrates enum-based dispatch through `ExecuteAsync<TRequest, TResponse>` in a .NET 8 console app, with simulated loyalty point additions and balance queries.
 
 1. **Console Projects**:
    - Basic console applications demonstrating fundamental C# concepts.
